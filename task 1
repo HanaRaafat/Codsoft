@@ -1,5 +1,6 @@
 #include <iostream>
 #include <ctime>
+// awl taskaya
 using namespace std;
 int main(){
     cout << "Welcome to our guessing number game"<< endl;

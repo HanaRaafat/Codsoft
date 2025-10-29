@@ -1,5 +1,6 @@
 #include<iostream>
 using namespace std;
+//rab3 taskayaS
 int main(){
  string tasks[100];
  string status[100];
