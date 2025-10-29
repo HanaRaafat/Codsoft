@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-
+//talt taskaya
 // Function to draw the board
 void drawBoard(const char square[])
 {
